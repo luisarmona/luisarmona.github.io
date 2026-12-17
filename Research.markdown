@@ -15,23 +15,26 @@ permalink: /research/
 
 - [Measuring the Market for Legal Firearms](https://www.aeaweb.org/articles?id=10.1257/pandp.20241082) (with Adam M. Rosenberg). _AEA Papers and Proceedings_, 2024.
 
-- [Learning Latent Product Characteristics and Consumer Preferences From Search Data](https://doi.org/10.1287/mksc.2023.0118) (with Greg Lewis and Giorgos Zervas). _Forthcoming, Marketing Science_ 
+- [Learning Latent Product Characteristics and Consumer Preferences From Search Data](https://doi.org/10.1287/mksc.2023.0118) (with Greg Lewis and Giorgos Zervas). _Marketing Science_, 2024.
 	- Python Package: [Learning-Mkt-Struct](https://github.com/luisarmona/learning-mkt-struct)
+
+- [What is Newsworthy? Theory and Evidence](https://www.aeaweb.org/articles?id=10.1257/aeri.20240285) (with Matthew Gentzkow, Emir Kamenica, and Jesse Shapiro). _AER:Insights_, 2026.
 
 ### Working Papers 
 
-- [Redesigning Federal Student Aid in Sub-baccalaureate Education](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4300755) (with Shengmao Cao). Job Market Paper.
-- [Second-Best Amendment: Market Power and Tax Design in the Firearms Industry](https://papers.ssrn.com/abstract=5194827) (with Adam Rosenberg)
+- [Redesigning Federal Student Aid in Sub-baccalaureate Education](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4300755) (with Shengmao Cao).
+- [Second-Best Amendment: Market Power and Tax Design in the Firearms Industry](https://papers.ssrn.com/abstract=5194827) (with Adam Rosenberg).
     - Media: [Promarket.org article](https://www.promarket.org/2026/04/08/a-new-firearms-tax-design-could-reduce-homicides-without-costing-gun-owners/)
-- [What is Newsworthy? Theory and Evidence](https://www.nber.org/papers/w32512) (with Matthew Gentzkow, Emir Kamenica, and Jesse Shapiro). _Forthcoming, AER:Insights_
-- [The Long-term Effects of Expanding Social Capital via Social Media](fb_rollout.pdf) (with Mike Bailey).
+- [The Long-term Effects of Social Media on Social Capital](fb_rollout.pdf) (with Michael Bailey).
+- [Quality Standards in College Educationand the Allocation of Human Capital](quality_standards.pdf) (With Felipe Brugues, Rebecca De Simone, and Sebastian Otero).
 
 ### Work in Progress
-
  
 - Accreditation and the Supply of Higher Education in the United States.
 
-- Estimating College-level Returns in Non-selective Higher Education (with Shengmao Cao)
+- Estimating College-level Returns in Non-selective Higher Education (with Shengmao Cao, Sara Ji)
+
+- The Militarization of Consumer Firearms (with Adam Rosenberg)
 
 ### Non-Economics Publications 
 
